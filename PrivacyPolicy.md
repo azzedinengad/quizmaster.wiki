@@ -18,7 +18,7 @@ Only aggregated, anonymized data is periodically transmitted to external service
 
 Please note that the Application utilizes third-party services that have their own Privacy Policy about handling data. Below are the links to the Privacy Policy of the third-party service providers used by the Application:
 
-Google Play Services(https://policies.google.com/privacy)
+[Google Play Services](https://policies.google.com/privacy)
 
 The Service Provider may disclose User Provided and Automatically Collected Information:
 
